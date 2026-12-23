@@ -1,8 +1,6 @@
-# GitHub repository Sponsor / Funding button configuration
-# Once GitHub Sponsors is enabled at https://github.com/sponsors/accounts,
-# uncomment the line below to show the native GitHub Sponsors option:
+# GitHub repository Sponsor button configuration
+# Once GitHub Sponsors is approved at https://github.com/sponsors/accounts,
+# uncomment the line below to show the native GitHub Sponsors button:
 # github: [0waitgoo]
 
-custom:
-  - https://github.com/0waitgoo/hiitun-matrix#sponsor
-  - https://media.hiitun.top/
+custom: ["https://media.hiitun.top/", "https://github.com/0waitgoo/hiitun-matrix#sponsor"]
