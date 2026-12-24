@@ -135,7 +135,7 @@ xattr -cr /Applications/HIITUN矩阵管理器.app
 ### 方式二：网页免登录打赏（Waffo 官方收银台 · 支持任意金额）
 - 直接访问：**[https://media.hiitun.top/sponsor](https://media.hiitun.top/sponsor)**（English：[media.hiitun.top/en/sponsor](https://media.hiitun.top/en/sponsor)）
 - 或点击本仓库顶部的 **「Sponsor」** 按钮直接跳转。
-- 无需注册或登录，填写收据邮箱并选择/输入 **`$0.50 – $1,000.00`** 任意金额即可通过 **Waffo Pancake 官方收银台**一次性付款（不自动续费）。
+- 无需注册或登录，填写联系邮箱并选择/输入 **`$0.50 – $1,000.00`** 任意金额即可通过 **Waffo Pancake 官方收银台**一次性支持（不自动续费；不提供发票或收据，后续使用同一邮箱注册或登录客户端可自动获赠 `$1 = 1,000` AI 积分）。
 - 若你是首次来访，也欢迎顺手点一颗 **Star ⭐**，或把项目分享给更多创作者朋友！
 
 ---
