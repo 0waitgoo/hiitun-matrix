@@ -132,11 +132,11 @@ xattr -cr /Applications/HIITUN矩阵管理器.app
 - 支持**任意金额**：**`$0.50 – $1,000.00`**（最多两位小数）。
 - **每 `$1` 自动兑换为 `1,000` AI 积分（`$0.01 = 10` 积分）**，一次性支持，**不自动续费**。
 
-### 方式二：GitHub 页面赞助（Sponsor）
-- 点击本仓库顶部的 **「Sponsor」** 按钮（已通过 `.github/FUNDING.yml` 配置），直达赞助说明与官方页面。
-- 若你是首次来访，也欢迎顺手点一颗 **Star ⭐**，或把项目分享给更多创作者朋友——这对项目同样是很大的鼓励！
-
-> 作者备注：如需开通 GitHub 官方 Sponsors 直接收款，请持续关注仓库顶部 **Sponsor** 入口更新。
+### 方式二：网页免登录打赏（Waffo 官方收银台 · 支持任意金额）
+- 直接访问：**[https://media.hiitun.top/sponsor](https://media.hiitun.top/sponsor)**（English：[media.hiitun.top/en/sponsor](https://media.hiitun.top/en/sponsor)）
+- 或点击本仓库顶部的 **「Sponsor」** 按钮直接跳转。
+- 无需注册或登录，填写收据邮箱并选择/输入 **`$0.50 – $1,000.00`** 任意金额即可通过 **Waffo Pancake 官方收银台**一次性付款（不自动续费）。
+- 若你是首次来访，也欢迎顺手点一颗 **Star ⭐**，或把项目分享给更多创作者朋友！
 
 ---
 
