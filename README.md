@@ -37,6 +37,25 @@
 - **开箱即用 & 应用内自动检测更新**：安装包内置 Chromium 与 FFmpeg；从 `v0.1.36+` 起支持检查新版本、SHA256 完整性校验与一键升级。
 - **免费开放 + 灵活 AI 方案**：既可直接用内置积分 AI，也可免费接入自己的第三方 OpenAI 兼容 API（不扣积分、Key 不上传服务器）。
 
+
+---
+
+## 界面预览与图文介绍
+
+### 1. 一屏管理 16 大平台 · 免费开放
+![HIITUN Matrix 总览](./assets/overview-hero.png)
+
+### 2. AI 自动运营 · 多平台口吻改写
+![AI 自动运营预览](./assets/preview-ai-automation.png)
+
+### 3. 账号管理 · 独立环境隔离保活
+![账号管理与保活矩阵](./assets/preview-accounts.png)
+
+### 4. 全面免费开放 & 自愿打赏支持
+| 免费开放与支持入口 | 免登录打赏页（`/sponsor`） |
+| :---: | :---: |
+| ![免费版与支持作者入口](./assets/free-and-sponsor.png) | ![免登录打赏页](./assets/sponsor-page.png) |
+
 ---
 
 ## 支持平台与能力矩阵（16 个平台）
